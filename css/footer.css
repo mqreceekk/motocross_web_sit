@@ -1,0 +1,37 @@
+footer {
+    background: var(--cerna);
+    color: var(--tmavsi-stribrna);
+    border-top: 3px solid var(--seda);
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 24px 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer ul {
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+footer a {
+    color: var(--stribrna);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--bila);
+    text-decoration: underline;
+}

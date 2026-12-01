@@ -1,0 +1,12 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    background: var(--bila);
+    color: var(--cerna);
+}
+
+main {
+    flex: 1;
+}
