@@ -10,3 +10,53 @@ body {
 main {
     flex: 1;
 }
+
+.hero {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: url('../img/motophoto-main.png') center / cover no-repeat;
+    color: var(--bila);
+}
+
+/* tmavá vrstva přes obrázek */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(8, 8, 8, 0.85) 0%, rgba(8, 8, 8, 0.3) 100%);
+}
+
+.hero-obsah {
+    position: relative;
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 0 40px;
+    width: 100%;
+}
+
+.main-text {
+    font-size: 5rem;
+    margin-bottom: 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 18px;
+    margin-left: 2px;
+    padding: 19px 28px;
+    background: var(--bila);
+    color: var(--cerna);
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 70px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    letter-spacing: 2px;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px var(--seda);
+}
