@@ -1,0 +1,28 @@
+@import url('navbar.css');
+@import url('footer.css');
+@import url('body.css');
+
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    font-family: 'Barlow', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Unbounded', sans-serif;
+}
+
+:root {
+    --cerna: #080808;
+    --seda: #3a3d45;
+    --racing-cervena: #e10600;
+    --svetle-cervena: #ff5a54;
+    --tmavsi-cervena: #a30500;
+    --modra: #1f5bff;
+    --svetle-modra: #7aa2ff;
+    --tmavsi-modra: #0b1a40;
+    --stribrna: #c8ccd4;
+    --tmavsi-stribrna: #aeb3bd;
+    --bila: #f4f4f6;
+}
