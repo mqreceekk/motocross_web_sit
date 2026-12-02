@@ -1,5 +1,10 @@
 {
   "rewrites": [
-    { "source": "/", "destination": "/html/index.html" }
+    { "source": "/", "destination": "/html/index.html" },
+    { "source": "/index.html", "destination": "/html/index.html" },
+    { "source": "/Drivers.html", "destination": "/html/Drivers.html" },
+    { "source": "/News.html", "destination": "/html/News.html" },
+    { "source": "/RaceCalendar.html", "destination": "/html/RaceCalendar.html" },
+    { "source": "/Results.html", "destination": "/html/Results.html" }
   ]
 }
